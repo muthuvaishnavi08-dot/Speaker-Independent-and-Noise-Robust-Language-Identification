@@ -1,0 +1,10 @@
+streamlit>=1.40
+numpy
+pandas
+altair
+soundfile
+scipy
+matplotlib
+torch
+transformers
+speechbrain   # optional: open-set guard (other languages)
